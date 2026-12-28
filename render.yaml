@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: babyshopper-photo-search
+    runtime: docker
+    plan: free
+    region: singapore
+    healthCheckPath: /health
+    envVars:
+      - key: AUTO_SYNC
+        value: "1"
