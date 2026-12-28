@@ -8,7 +8,7 @@
 (function () {
   if (window.__psChatReady) return;
   window.__psChatReady = true;
-  var ENDPOINT = 'https://babyshopper-photo-search-production.up.railway.app/search';
+  var ENDPOINT = 'https://babyshopper-photo-search.onrender.com/search';
   var CSS = ''
     + '.ps-chat-thumb{display:block;max-width:160px;max-height:160px;border-radius:10px}'
     + '.ps-chat-cards{display:flex;flex-direction:column;gap:8px;margin-top:8px;white-space:normal}'
